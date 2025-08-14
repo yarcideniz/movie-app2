@@ -9,6 +9,9 @@ const movie_list = [
       "https://image.tmdb.org/t/p/original/aKuFiU82s5ISJpGZp7YkIr3kCUd.jpg",
     Duration: 135,
     Rating: 8.7,
+    Description:
+      "Sıkı Dostlar'da, Henry Hill adında bir gangster, Jimmy Conway ve Tommy De Vito adlı iki arkadaşıyla birlikte bir soyguna kalkışır...",
+    TrailerUrl: "https://www.youtube.com/watch?v=2ilzidi_J8Q",
   },
   {
     Id: "120",
@@ -18,6 +21,9 @@ const movie_list = [
       "https://image.tmdb.org/t/p/original/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
     Duration: 115,
     Rating: 7.8,
+    Description:
+      "Yüzüklerin Efendisi: Kralın Dönüşü, Tek Yüzük'ün yok edilmesi için verilen mücadeleyi konu ediyor...",
+    TrailerUrl: "https://www.youtube.com/watch?v=x8UAUAuKNcU",
   },
   {
     Id: "27205",
@@ -27,6 +33,9 @@ const movie_list = [
       "https://image.tmdb.org/t/p/original/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
     Duration: 145,
     Rating: 8.8,
+    Description:
+      "Leonardo DiCaprio bu yapımda, çok yetenekli bir hırsız olan Dom Cobb ile karşımızda...",
+    TrailerUrl: "https://www.youtube.com/watch?v=YoHD9XEInc0",
   },
   {
     Id: "105",
@@ -36,6 +45,9 @@ const movie_list = [
       "https://image.tmdb.org/t/p/original/fNOH9f1aA7XRTzl1sAOx9iF553Q.jpg",
     Duration: 125,
     Rating: 8.8,
+    Description:
+      "Geleceğe Dönüş'te, deli dolu bilimadamı Dr. Brown zamanda yolculuğu mümkün kılan bir araba geliştirir...",
+    TrailerUrl: "https://www.youtube.com/watch?v=qvsgGtivCgs",
   },
   {
     Id: "dune2",
@@ -45,6 +57,9 @@ const movie_list = [
       "https://upload.wikimedia.org/wikipedia/en/5/52/Dune_Part_Two_poster.jpeg",
     Duration: 155,
     Rating: 6.8,
+    Description:
+      "Dune: Çöl Gezegeni Bölüm İki, ailesini yok edenlere karşı intikam savaşı başlatan Paul Atreides'in hikayesini konu ediyor.",
+    TrailerUrl: "https://www.youtube.com/watch?v=Way9Dexny3w",
   },
   {
     Id: "insideout2",
@@ -54,6 +69,9 @@ const movie_list = [
       "https://upload.wikimedia.org/wikipedia/en/f/f7/Inside_Out_2_poster.jpg",
     Duration: 125,
     Rating: 8.8,
+    Description:
+      "Ters Yüz 2, artık bir ergen olan ve çok daha çılgın, kişiselleştirilmiş duygularla uğraşmak zorunda olan Genç Riley'nin maceralarını konu ediyor.",
+    TrailerUrl: "https://www.youtube.com/watch?v=LEjhY15eCx0",
   },
   {
     Id: "furiosa2024",
@@ -63,6 +81,9 @@ const movie_list = [
       "https://upload.wikimedia.org/wikipedia/en/3/34/Furiosa_A_Mad_Max_Saga.jpg",
     Duration: 125,
     Rating: 8.2,
+    Description:
+      "Furiosa: Bir Mad Max Destanı, yaşadıklarından sonra güçlü bir savaşçıya dönüşen Furiosa’nın hikayesini konu ediyor.",
+    TrailerUrl: "https://www.youtube.com/watch?v=XJMuhwVlca4",
   },
   {
     Id: "civilwar2024",
@@ -72,6 +93,9 @@ const movie_list = [
       "https://upload.wikimedia.org/wikipedia/en/0/0d/Civil_War_2024_film_poster.jpeg",
     Duration: 105,
     Rating: 5.8,
+    Description:
+      "İç Savaş, ABD'nin çöküşün eşiğinde olduğu bir yakın gelecekte geçiyor.",
+    TrailerUrl: "https://www.youtube.com/watch?v=aDyQxtg0V2w",
   },
   {
     Id: "fallguy2024",
@@ -81,6 +105,9 @@ const movie_list = [
       "https://upload.wikimedia.org/wikipedia/en/1/1f/The_Fall_Guy_%282024%29_poster.jpg",
     Duration: 125,
     Rating: 7.2,
+    Description:
+      "Emekli bir dublör, yıldız oyuncunun kaybolmasıyla geri çağrılır.",
+    TrailerUrl: "https://www.youtube.com/watch?v=j7jPnwVGdZ8",
   },
   {
     Id: "oppenheimer2023",
@@ -90,6 +117,8 @@ const movie_list = [
       "https://upload.wikimedia.org/wikipedia/en/4/4a/Oppenheimer_%28film%29.jpg",
     Duration: 145,
     Rating: 8.9,
+    Description: "J. Robert Oppenheimer’ın Manhattan Projesi’ndeki rolü.",
+    TrailerUrl: "https://www.youtube.com/watch?v=uYPbbksJxIg",
   },
   {
     Id: "barbie2023",
@@ -99,6 +128,9 @@ const movie_list = [
       "https://upload.wikimedia.org/wikipedia/en/0/0b/Barbie_2023_poster.jpg",
     Duration: 125,
     Rating: 8.8,
+    Description:
+      "Barbie, kendine uygun dünyayı bulma umuduyla yolculuğa çıkar.",
+    TrailerUrl: "https://www.youtube.com/watch?v=pBk4NYhWNMM",
   },
   {
     Id: "spiderverse2023",
@@ -108,6 +140,9 @@ const movie_list = [
       "https://upload.wikimedia.org/wikipedia/en/b/b4/Spider-Man-_Across_the_Spider-Verse_poster.jpg",
     Duration: 140,
     Rating: 6.6,
+    Description:
+      "Miles Morales paralel evrenler arasında büyük bir tehditle yüzleşir.",
+    TrailerUrl: "https://www.youtube.com/watch?v=cqGjhVJWtEg",
   },
   {
     Id: "poorthings2023",
@@ -117,56 +152,72 @@ const movie_list = [
       "https://upload.wikimedia.org/wikipedia/en/f/f3/Poor_Things_poster.jpg",
     Duration: 145,
     Rating: 8.9,
+    Description: "Bilimsel bir deneyle hayata dönen Bella’nın keşif yolculuğu.",
+    TrailerUrl: "https://www.youtube.com/watch?v=_klfx5sGzFk",
   },
 ];
 
 const Selected_movie_list = [];
 
-export default function App() {
-  const [movies, setMovies] = useState(movie_list); // tüm filmler (ham liste)
-  const [selectedMovies, setSelectedMovies] = useState(Selected_movie_list); // sağ panel listesi
-  const [query, setQuery] = useState(""); // ARAMA metni burada tutulur (kontrollü input)
+// YouTube linkini <iframe> için embed formatına çevirir
+function toEmbed(url = "") {
+  if (url.includes("watch?v=")) return url.replace("watch?v=", "embed/");
+  if (url.includes("youtu.be/"))
+    return url.replace("youtu.be/", "www.youtube.com/embed/");
+  return url;
+}
 
-  // Türkçe küçük harfe çevirme: "I/İ/Ş/Ğ" gibi harfler için doğru eşleşme sağlar
+export default function App() {
+  const [movies] = useState(movie_list); // tüm filmler (ham liste)
+  const [selectedMovies, setSelectedMovies] = useState(Selected_movie_list); // sağ panel listesi
+  const [query, setQuery] = useState(""); // arama metni
+  const [activeMovie, setActiveMovie] = useState(null); // detay modu
+
   const toKey = (s) => s.toLocaleLowerCase("tr");
 
-  // filtrelenmiş liste: query değişirse yeniden hesaplanır (useMemo performans için)
   const filteredMovies = useMemo(() => {
-    const q = toKey(query.trim()); // boşlukları kırp + TR locale ile küçült
-    if (!q) return movies; // arama boşsa: tüm filmleri göster
+    const q = toKey(query.trim());
+    if (!q) return movies;
     return movies.filter(
-      (m) => toKey(m.Title).includes(q) || m.Year.includes(q) // başlıkta veya yılda geçenleri al
+      (m) => toKey(m.Title).includes(q) || m.Year.includes(q)
     );
-  }, [movies, query]); // bağımlılıklar: movies ya da query değişince tekrar çalışır
+  }, [movies, query]);
 
-  // Soldaki “Listeye Ekle” butonu çağırır: aynı Id varsa ekleme (duplikeyi engelle)
   const handleAdd = (movie) => {
     setSelectedMovies((prev) =>
       prev.some((m) => m.Id === movie.Id) ? prev : [...prev, { ...movie }]
     );
   };
-
-  // Sağdaki “Sil” butonu çağırır: Id’ye göre çıkar
   const handleRemove = (id) => {
     setSelectedMovies((prev) => prev.filter((m) => m.Id !== id));
   };
 
+  const openDetail = (movie) => setActiveMovie(movie);
+  const closeDetail = () => setActiveMovie(null);
+
   return (
     <>
-      {/* Nav’a: filtrelenmiş sayıyı, arama metnini ve güncelleme fonksiyonunu veriyoruz */}
       <Nav
-        total={filteredMovies.length} // “X kayıt bulundu” yazısı
-        query={query} // input’un değeri
-        onQueryChange={setQuery} // input değişince App’teki query’i günceller
+        total={filteredMovies.length}
+        query={query}
+        onQueryChange={setQuery}
       />
 
-      {/* Main’e: FİLTRELENMİŞ listeyi ve ekle/çıkar fonksiyonlarını veriyoruz */}
-      <Main
-        movies={filteredMovies}
-        selectedMovies={selectedMovies}
-        onAdd={handleAdd}
-        onRemove={handleRemove}
-      />
+      {activeMovie ? (
+        <MovieDetail
+          movie={activeMovie}
+          onBack={closeDetail}
+          onAdd={handleAdd}
+        />
+      ) : (
+        <Main
+          movies={filteredMovies}
+          selectedMovies={selectedMovies}
+          onAdd={handleAdd}
+          onRemove={handleRemove}
+          onOpenDetail={openDetail}
+        />
+      )}
     </>
   );
 }
@@ -181,19 +232,18 @@ function Nav({ total, query, onQueryChange }) {
           </div>
 
           <div className="col-4">
-            {/* input-group: sağda bir “temizle” butonu gösterebilmek için */}
             <div className="input-group">
               <input
                 type="text"
                 className="form-control"
                 placeholder="Film ara..."
-                value={query} // kontrollü input → değer App’ten gelir
-                onChange={(e) => onQueryChange(e.target.value)} // yazdıkça App’teki query güncellenir
+                value={query}
+                onChange={(e) => onQueryChange(e.target.value)}
               />
-              {query && ( // arama boş değilse “temizle” butonu göster
+              {query && (
                 <button
                   className="btn btn-outline-light"
-                  onClick={() => onQueryChange("")} // tıklayınca aramayı sıfırla
+                  onClick={() => onQueryChange("")}
                   title="Temizle"
                 >
                   <i className="bi bi-x-lg"></i>
@@ -203,8 +253,7 @@ function Nav({ total, query, onQueryChange }) {
           </div>
 
           <div className="col-4 text-end">
-            <strong>{total}</strong> kayıt bulundu.{" "}
-            {/* filtrelenmiş liste sayısı */}
+            <strong>{total}</strong> kayıt bulundu.
           </div>
         </div>
       </div>
@@ -212,7 +261,7 @@ function Nav({ total, query, onQueryChange }) {
   );
 }
 
-function Main({ movies, selectedMovies, onAdd, onRemove }) {
+function Main({ movies, selectedMovies, onAdd, onRemove, onOpenDetail }) {
   return (
     <main className="container">
       <div className="row mt-2">
@@ -221,6 +270,7 @@ function Main({ movies, selectedMovies, onAdd, onRemove }) {
             movies={movies}
             selectedMovies={selectedMovies}
             onAdd={onAdd}
+            onOpenDetail={onOpenDetail}
           />
         </div>
         <div className="col-md-3">
@@ -234,7 +284,7 @@ function Main({ movies, selectedMovies, onAdd, onRemove }) {
   );
 }
 
-function MovieList({ movies, selectedMovies, onAdd }) {
+function MovieList({ movies, selectedMovies, onAdd, onOpenDetail }) {
   const [isMovieOpen, setIsMovieOpen] = useState(true);
 
   return (
@@ -259,37 +309,61 @@ function MovieList({ movies, selectedMovies, onAdd }) {
             return (
               <div className="col mb-2" key={movie.Id}>
                 <div className="card h-100">
-                  <img
-                    src={movie.Poster}
-                    alt={movie.Title}
-                    className="card-img-top"
-                    style={{
-                      aspectRatio: "2 / 3",
-                      width: "100%",
-                      objectFit: "cover",
-                    }}
-                  />
+                  <button
+                    className="p-0 border-0 bg-transparent"
+                    onClick={() => onOpenDetail(movie)}
+                    title="Detaya git"
+                  >
+                    <img
+                      src={movie.Poster}
+                      alt={movie.Title}
+                      className="card-img-top"
+                      style={{
+                        aspectRatio: "2 / 3",
+                        width: "100%",
+                        objectFit: "cover",
+                      }}
+                    />
+                  </button>
+
                   <div className="card-body d-flex flex-column">
-                    <h6 className="card-title">{movie.Title}</h6>
+                    <h6
+                      className="card-title text-start"
+                      role="button"
+                      onClick={() => onOpenDetail(movie)}
+                    >
+                      {movie.Title}
+                    </h6>
+
                     <div className="mb-2">
                       <i className="bi bi-calendar2-date me-1"></i>
                       <span>{movie.Year}</span>
                     </div>
-                    <button
-                      className="btn btn-sm btn-primary mt-auto"
-                      onClick={() => onAdd(movie)}
-                      disabled={alreadySelected}
-                    >
-                      {alreadySelected ? (
-                        <>
-                          <i className="bi bi-check2 me-1"></i>Eklendi
-                        </>
-                      ) : (
-                        <>
-                          <i className="bi bi-plus-circle me-1"></i>Listeye Ekle
-                        </>
-                      )}
-                    </button>
+
+                    <div className="d-flex gap-2 mt-auto">
+                      <button
+                        className="btn btn-sm btn-secondary flex-grow-1"
+                        onClick={() => onOpenDetail(movie)}
+                      >
+                        Detay
+                      </button>
+                      <button
+                        className="btn btn-sm btn-primary flex-grow-1"
+                        onClick={() => onAdd(movie)}
+                        disabled={alreadySelected}
+                      >
+                        {alreadySelected ? (
+                          <>
+                            <i className="bi bi-check2 me-1"></i>Eklendi
+                          </>
+                        ) : (
+                          <>
+                            <i className="bi bi-plus-circle me-1"></i>Listeye
+                            Ekle
+                          </>
+                        )}
+                      </button>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -310,7 +384,6 @@ function SelectedMovieList({ selectedMovies, onRemove }) {
 
   return (
     <div className="movie-list">
-      {/* BUTON: ayrı */}
       <div className="mb-2">
         <button
           className="btn btn-sm btn-outline-primary"
@@ -324,14 +397,12 @@ function SelectedMovieList({ selectedMovies, onRemove }) {
         </button>
       </div>
 
-      {/* BİLGİ: kart içinde */}
       <div className="card mb-2">
         <div className="card-body py-2">
           <h6 className="mb-0">{infoText}</h6>
         </div>
       </div>
 
-      {/* LİSTE */}
       {isSelectedOpen &&
         selectedMovies.map((movie) => (
           <div className="card mb-2" key={movie.Id}>
@@ -374,5 +445,64 @@ function SelectedMovieList({ selectedMovies, onRemove }) {
           </div>
         ))}
     </div>
+  );
+}
+
+function MovieDetail({ movie, onBack, onAdd }) {
+  return (
+    <main className="container my-3">
+      <button className="btn btn-outline-secondary mb-3" onClick={onBack}>
+        <i className="bi bi-arrow-left me-1"></i> Geri dön
+      </button>
+
+      <div className="row g-4">
+        <div className="col-md-4">
+          <img
+            src={movie.Poster}
+            alt={movie.Title}
+            className="img-fluid rounded"
+            style={{ width: "100%", aspectRatio: "2 / 3", objectFit: "cover" }}
+          />
+        </div>
+
+        <div className="col-md-8">
+          <h2 className="mb-1">{movie.Title}</h2>
+          <p className="text-muted mb-2">
+            <i className="bi bi-calendar2 me-1"></i> {movie.Year} &nbsp;•&nbsp;
+            <i className="bi bi-hourglass-split me-1"></i>{" "}
+            {movie.Duration ?? "-"} dk &nbsp;•&nbsp;
+            <i className="bi bi-star-fill text-warning me-1"></i>{" "}
+            {movie.Rating ?? "-"}
+          </p>
+
+          <p className="lead">{movie.Description || "Açıklama eklenmedi."}</p>
+
+          <div className="d-flex gap-2 mt-3">
+            <button className="btn btn-primary" onClick={() => onAdd(movie)}>
+              <i className="bi bi-plus-circle me-1"></i> Listeye Ekle
+            </button>
+            <a
+              className="btn btn-outline-dark"
+              href={movie.TrailerUrl}
+              target="_blank"
+              rel="noreferrer"
+            >
+              YouTube’da Aç
+            </a>
+          </div>
+
+          {movie.TrailerUrl && (
+            <div className="ratio ratio-16x9 mt-4">
+              <iframe
+                src={toEmbed(movie.TrailerUrl)}
+                title={`${movie.Title} Trailer`}
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowFullScreen
+              />
+            </div>
+          )}
+        </div>
+      </div>
+    </main>
   );
 }
